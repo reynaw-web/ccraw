@@ -1,0 +1,75 @@
+{
+  "A-Judge.me识别但API返回0条": [
+    "https://musso.eu/products/musso-e600-se-ergonomic-office-wom",
+    "https://musso.eu/products/musso-e80-muse-femmeposture-ergono",
+    "https://www.urevo.com/products/urevo-cyberpad-for-home-tread",
+    "https://www.urevo.com/products/urevo-strol-2s-pro-treadmill",
+    "https://eu.mustardmade.com/products/the-shorty-in-poppy",
+    "https://eu.mustardmade.com/products/the-midi-in-blush",
+    "https://www.clouvou.com/collections/tische/products/cleverde",
+    "https://www.clouvou.com/collections/tische/products/masterde"
+  ],
+  "B-Reviews.io识别但API返回0条": [
+    "https://sihoooffice.de/en/products/doro-s300-ergonomischer-b",
+    "https://sihoooffice.de/en/products/doro-s100-ergonomischer-b"
+  ],
+  "C-Yotpo识别但API返回0条": [
+    "https://kipli.com/de/product/die-taschenfederkernmatratze",
+    "https://kipli.com/de/product/naturlatex-matratze/"
+  ],
+  "D-Stamped检测到未实现": [
+    "https://www.city-sports.eu/products/citysports-foldable-walk",
+    "https://www.city-sports.eu/products/citysports-elektrisches-"
+  ],
+  "E-Okendo检测到未实现": [
+    "https://www.westwing.de/modulares-ecksofa-lennon-105582.html",
+    "https://www.westwing.de/cord-ecksofa-melva-4-sitzer-in-beige",
+    "https://www.westwing.de/schubladenkommode-vienna-mit-wiener-",
+    "https://www.westwing.de/kommode-fana-156899.html"
+  ],
+  "F-Trustpilot公司评论非商品": [
+    "https://www.dpj-workspace.com/at/hoehenverstellbare-schreibt",
+    "https://www.dpj-workspace.com/be/ergonomische-bureaustoel/27",
+    "https://www.ehrenkind.de/products/2er-pack-baby-schlafsack-w",
+    "https://www.ehrenkind.de/products/2-er-pack-sommerschlafsack",
+    "https://sofacompany.com/de-de/sofas/oscar",
+    "https://sofacompany.com/de-de/sofas/ernest"
+  ],
+  "G-需要点击才显示Ikea": [
+    "https://www.ikea.com/de/de/p/trotten-schreibtisch-sitz-steh-",
+    "https://www.ikea.com/de/de/p/mittzon-schreibtisch-sitz-steh-"
+  ],
+  "H-自建系统Thuma": [
+    "https://www.thuma.co/products/classic-bed",
+    "https://www.thuma.co/products/signature-bed"
+  ],
+  "I-Playwright检测也无系统": [
+    "https://www.inwerk-bueromoebel.de/buerotische/hoehenverstell",
+    "https://www.inwerk-bueromoebel.de/alle-bueromoebel/buerotisc",
+    "https://www.ergotopia.de/ergonomie-shop/gesund-sitzen/ergono",
+    "https://www.tikamoon.de/art-sofa-aus-massives-palisanderholz",
+    "https://www.tikamoon.de/art-sofa-2-sitzer-woodnest-aus-massi",
+    "https://www.sklum.com/de/kaufen-3-sitzer-sofa/149837-3-sitze",
+    "https://www.sklum.com/de/kaufen-3-sitzer-gartensofas/176185-",
+    "https://de.walkingpad.com/products/walkingpad-z1-klappbares-",
+    "https://de.walkingpad.com/products/walkingpad-a1-pro-klappba",
+    "https://www.home24.de/produkt/sideboard-aracala",
+    "https://www.home24.de/produkt/sideboard-dama-iii-beton-dekor",
+    "https://www.sklum.com/de/kaufen-regale/38509-regal-pex.html",
+    "https://www.sklum.com/de/kaufen-regalboden/72262-emine-modul",
+    "https://www.tikamoon.de/art-kommode-minimalys-aus-massivem-t",
+    "https://www.tikamoon.de/art-kommode-aus-massivem-teakholz-ko",
+    "https://tylko.com/de-de/mobel/regalsystem/4969598%2Cj%2C",
+    "https://tylko.com/de-de/mobel/regalsysteme/3762506%2Cj%2C",
+    "https://store.hermanmiller.com/office-chairs-aeron/aeron-cha",
+    "https://store.hermanmiller.com/office-chairs-embody/embody-c",
+    "https://www.grueneerde.com/de-de/p/bett-almeno-housse-mit-we",
+    "https://www.grueneerde.com/de-de/p/bett-akato/ge-p-31461",
+    "https://www.sofanella.de/stoff-2-sitzer-kinosofa-millesimo/3",
+    "https://www.sofanella.de/stoff-3-sitzer-sofa-millesimo/33-ML",
+    "https://www.futononline.de/futons/futonmatratzen/80/futon-ka",
+    "https://www.futononline.de/matratzen/naturmatratzen/77/natur",
+    "https://www.woodica.de/mobel/couchtische-aus-eiche/couchtisc",
+    "https://www.woodica.de/mobel/couchtische-aus-eiche/couchtisc"
+  ]
+}

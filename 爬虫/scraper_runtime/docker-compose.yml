@@ -1,0 +1,9 @@
+services:
+  scraper-api:
+    build:
+      context: ..
+      dockerfile: scraper_runtime/Dockerfile
+    ports:
+      - "8765:8765"
+    environment:
+      - SCRAPER_RUNTIME_PORT=8765

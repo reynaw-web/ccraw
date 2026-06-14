@@ -1,0 +1,125 @@
+﻿Python路径: C:\Users\rey\AppData\Local\Programs\Python\Python312\python.exe
+工作目录: D:\桌面\6.12
+爬虫目录: D:\桌面\6.12\爬虫
+
+======================================================================
+Judge.me + Ikea 修复验证
+======================================================================
+
+
+######################################################################
+# Judge.me 测试
+######################################################################
+
+======================================================================
+测试: UREVO CyberPad (应有26条)
+URL: https://www.urevo.com/products/urevo-cyberpad-for-home-tread...
+======================================================================
+✗ 成功: True
+✗ 评论系统: Judge.me
+✗ 评论数: 0
+  提取方法: api
+  Shop Domain: urevo-5183.myshopify.com
+  Product ID: SPFTMWP1USBK25
+
+======================================================================
+测试: UREVO Strol 2S (应有64条)
+URL: https://www.urevo.com/products/urevo-strol-2s-pro-treadmill...
+======================================================================
+✗ 成功: True
+✗ 评论系统: Judge.me
+✗ 评论数: 0
+  提取方法: api
+  Shop Domain: urevo-5183.myshopify.com
+  Product ID: SPFTMWP1USBK20
+
+======================================================================
+测试: Clouvou CleverDesk (应有2条)
+URL: https://www.clouvou.com/collections/tische/products/cleverde...
+======================================================================
+✗ 成功: True
+✗ 评论系统: Judge.me
+✗ 评论数: 0
+  提取方法: api
+  Shop Domain: clouvou.myshopify.com
+  Product ID: 11933653139720
+
+======================================================================
+测试: Clouvou MasterDesk (应有2条)
+URL: https://www.clouvou.com/collections/tische/products/masterde...
+======================================================================
+✗ 成功: True
+✗ 评论系统: Judge.me
+✗ 评论数: 0
+  提取方法: api
+  Shop Domain: clouvou.myshopify.com
+  Product ID: 11933343318280
+
+======================================================================
+测试: Clouvou CleverSeat (已成功-验证)
+URL: https://www.clouvou.com/products/cleverseat...
+======================================================================
+✓ 成功: True
+✓ 评论系统: Judge.me
+✓ 评论数: 8
+  提取方法: html_fallback
+  Shop Domain: clouvou.myshopify.com
+  Product ID: 9412189716744
+
+  前2条评论:
+    1. Jens We - 4星: Stabile Qualität . Das einzige was mich ...
+    2. LeGu - 5星: Leider hatte sich das Mesh aus dem Rahme...
+
+Judge.me 汇总: 1/5 成功
+
+######################################################################
+# Ikea 测试
+######################################################################
+
+======================================================================
+测试: Ikea TROTTEN (应有480条)
+URL: https://www.ikea.com/de/de/p/trotten-schreibtisch-sitz-steh-...
+======================================================================
+[Extractor] Using Playwright for www.ikea.com
+[Extractor] Using Playwright for www.ikea.com
+✗ 成功: True
+✗ 评论系统: Ikea
+✗ 评论数: 0
+  提取方法: html_with_playwright
+
+======================================================================
+测试: Ikea MITTZON
+URL: https://www.ikea.com/de/de/p/mittzon-schreibtisch-sitz-steh-...
+======================================================================
+[Extractor] Using Playwright for www.ikea.com
+[Extractor] Using Playwright for www.ikea.com
+✗ 成功: True
+✗ 评论系统: Ikea
+✗ 评论数: 0
+  提取方法: html_with_playwright
+
+Ikea 汇总: 0/2 成功
+
+======================================================================
+总体汇总
+======================================================================
+总测试数: 7
+成功数: 1
+成功率: 14.3%
+
+详细结果:
+  ✗ [Judge.me] UREVO CyberPad (应有26条)
+  ✗ [Judge.me] UREVO Strol 2S (应有64条)
+  ✗ [Judge.me] Clouvou CleverDesk (应有2条)
+  ✗ [Judge.me] Clouvou MasterDesk (应有2条)
+  ✓ [Judge.me] Clouvou CleverSeat (已成功-验证)
+  ✗ [Ikea] Ikea TROTTEN (应有480条)
+  ✗ [Ikea] Ikea MITTZON
+
+======================================================================
+修复效果评估
+======================================================================
+Judge.me修复: 1/5 成功 ✗ 需要调试
+Ikea修复: 0/2 成功 ✗ 需要调试
+
+✗ 修复效果不佳，需要深入调试

@@ -1,0 +1,500 @@
+{
+  "A-有评论有系统可修复": [
+    {
+      "url": "https://www.urevo.com/products/urevo-cyberpad-for-home-tread",
+      "domain": "www.urevo.com",
+      "has_reviews": true,
+      "review_numbers": [
+        "3",
+        "26",
+        "20"
+      ],
+      "systems": [
+        "judge.me",
+        "loox"
+      ],
+      "clicked": false,
+      "html_size": 502
+    },
+    {
+      "url": "https://www.urevo.com/products/urevo-strol-2s-pro-treadmill",
+      "domain": "www.urevo.com",
+      "has_reviews": true,
+      "review_numbers": [
+        "64",
+        "12",
+        "20"
+      ],
+      "systems": [
+        "yotpo",
+        "judge.me",
+        "loox",
+        "okendo"
+      ],
+      "clicked": true,
+      "html_size": 888
+    },
+    {
+      "url": "https://eu.mustardmade.com/products/the-shorty-in-poppy",
+      "domain": "eu.mustardmade.com",
+      "has_reviews": true,
+      "review_numbers": [
+        "11"
+      ],
+      "systems": [
+        "yotpo",
+        "judge.me",
+        "loox",
+        "okendo"
+      ],
+      "clicked": true,
+      "html_size": 1127
+    },
+    {
+      "url": "https://eu.mustardmade.com/products/the-midi-in-blush",
+      "domain": "eu.mustardmade.com",
+      "has_reviews": true,
+      "review_numbers": [
+        "57"
+      ],
+      "systems": [
+        "yotpo",
+        "judge.me",
+        "loox",
+        "okendo"
+      ],
+      "clicked": true,
+      "html_size": 1126
+    },
+    {
+      "url": "https://www.clouvou.com/collections/tische/products/cleverde",
+      "domain": "www.clouvou.com",
+      "has_reviews": true,
+      "review_numbers": [
+        "2"
+      ],
+      "systems": [
+        "judge.me",
+        "trustpilot"
+      ],
+      "clicked": false,
+      "html_size": 427
+    },
+    {
+      "url": "https://www.clouvou.com/collections/tische/products/masterde",
+      "domain": "www.clouvou.com",
+      "has_reviews": true,
+      "review_numbers": [
+        "2"
+      ],
+      "systems": [
+        "judge.me",
+        "trustpilot"
+      ],
+      "clicked": false,
+      "html_size": 428
+    },
+    {
+      "url": "https://kipli.com/de/product/die-taschenfederkernmatratze",
+      "domain": "kipli.com",
+      "has_reviews": true,
+      "review_numbers": [
+        "64",
+        "13",
+        "20"
+      ],
+      "systems": [
+        "yotpo"
+      ],
+      "clicked": true,
+      "html_size": 570
+    },
+    {
+      "url": "https://www.dpj-workspace.com/at/hoehenverstellbare-schreibt",
+      "domain": "www.dpj-workspace.com",
+      "has_reviews": true,
+      "review_numbers": [
+        "3894"
+      ],
+      "systems": [
+        "trustpilot"
+      ],
+      "clicked": false,
+      "html_size": 313
+    }
+  ],
+  "B-有系统但无评论无法修复": [
+    {
+      "url": "https://musso.eu/products/musso-e600-se-ergonomic-office-wom",
+      "domain": "musso.eu",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [
+        "judge.me",
+        "loox"
+      ],
+      "clicked": false,
+      "html_size": 746
+    },
+    {
+      "url": "https://musso.eu/products/musso-e80-muse-femmeposture-ergono",
+      "domain": "musso.eu",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [
+        "judge.me",
+        "loox"
+      ],
+      "clicked": false,
+      "html_size": 747
+    },
+    {
+      "url": "https://sihoooffice.de/en/products/doro-s300-ergonomischer-b",
+      "domain": "sihoooffice.de",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [
+        "loox"
+      ],
+      "clicked": false,
+      "html_size": 895
+    },
+    {
+      "url": "https://sihoooffice.de/en/products/doro-s100-ergonomischer-b",
+      "domain": "sihoooffice.de",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [
+        "loox"
+      ],
+      "clicked": false,
+      "html_size": 895
+    },
+    {
+      "url": "https://www.city-sports.eu/products/citysports-foldable-walk",
+      "domain": "www.city-sports.eu",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [
+        "stamped",
+        "trustpilot"
+      ],
+      "clicked": false,
+      "html_size": 937
+    },
+    {
+      "url": "https://www.city-sports.eu/products/citysports-elektrisches-",
+      "domain": "www.city-sports.eu",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [
+        "stamped",
+        "trustpilot"
+      ],
+      "clicked": false,
+      "html_size": 937
+    },
+    {
+      "url": "https://www.dpj-workspace.com/be/ergonomische-bureaustoel/27",
+      "domain": "www.dpj-workspace.com",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [
+        "trustpilot"
+      ],
+      "clicked": false,
+      "html_size": 356
+    },
+    {
+      "url": "https://www.ehrenkind.de/products/2er-pack-baby-schlafsack-w",
+      "domain": "www.ehrenkind.de",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [
+        "trustpilot"
+      ],
+      "clicked": false,
+      "html_size": 439
+    },
+    {
+      "url": "https://www.ehrenkind.de/products/2-er-pack-sommerschlafsack",
+      "domain": "www.ehrenkind.de",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [
+        "trustpilot"
+      ],
+      "clicked": false,
+      "html_size": 439
+    },
+    {
+      "url": "https://store.hermanmiller.com/office-chairs-aeron/aeron-cha",
+      "domain": "store.hermanmiller.com",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [
+        "powerreviews"
+      ],
+      "clicked": false,
+      "html_size": 2124
+    },
+    {
+      "url": "https://store.hermanmiller.com/office-chairs-embody/embody-c",
+      "domain": "store.hermanmiller.com",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [
+        "powerreviews"
+      ],
+      "clicked": false,
+      "html_size": 2124
+    }
+  ],
+  "C-无系统但有评论需分析": [
+    {
+      "url": "https://www.tikamoon.de/art-sofa-aus-massives-palisanderholz",
+      "domain": "www.tikamoon.de",
+      "has_reviews": true,
+      "review_numbers": [
+        "0022",
+        "560"
+      ],
+      "systems": [],
+      "clicked": false,
+      "html_size": 548
+    },
+    {
+      "url": "https://www.grueneerde.com/de-de/p/bett-almeno-housse-mit-we",
+      "domain": "www.grueneerde.com",
+      "has_reviews": true,
+      "review_numbers": [
+        "0022"
+      ],
+      "systems": [],
+      "clicked": false,
+      "html_size": 308
+    },
+    {
+      "url": "https://www.grueneerde.com/de-de/p/bett-akato/ge-p-31461",
+      "domain": "www.grueneerde.com",
+      "has_reviews": true,
+      "review_numbers": [
+        "0022",
+        "5"
+      ],
+      "systems": [],
+      "clicked": false,
+      "html_size": 654
+    }
+  ],
+  "D-完全无评论无系统": [
+    {
+      "url": "https://www.westwing.de/modulares-ecksofa-lennon-105582.html",
+      "domain": "www.westwing.de",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [],
+      "clicked": false,
+      "html_size": 421
+    },
+    {
+      "url": "https://www.westwing.de/cord-ecksofa-melva-4-sitzer-in-beige",
+      "domain": "www.westwing.de",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [],
+      "clicked": false,
+      "html_size": 380
+    },
+    {
+      "url": "https://www.westwing.de/schubladenkommode-vienna-mit-wiener-",
+      "domain": "www.westwing.de",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [],
+      "clicked": false,
+      "html_size": 380
+    },
+    {
+      "url": "https://www.ikea.com/de/de/p/trotten-schreibtisch-sitz-steh-",
+      "domain": "www.ikea.com",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [],
+      "clicked": false,
+      "html_size": 523
+    },
+    {
+      "url": "https://www.ikea.com/de/de/p/mittzon-schreibtisch-sitz-steh-",
+      "domain": "www.ikea.com",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [],
+      "clicked": false,
+      "html_size": 523
+    },
+    {
+      "url": "https://www.inwerk-bueromoebel.de/buerotische/hoehenverstell",
+      "domain": "www.inwerk-bueromoebel.de",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [],
+      "clicked": false,
+      "html_size": 725
+    },
+    {
+      "url": "https://www.inwerk-bueromoebel.de/alle-bueromoebel/buerotisc",
+      "domain": "www.inwerk-bueromoebel.de",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [],
+      "clicked": false,
+      "html_size": 723
+    },
+    {
+      "url": "https://www.ergotopia.de/ergonomie-shop/gesund-sitzen/ergono",
+      "domain": "www.ergotopia.de",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [],
+      "clicked": false,
+      "html_size": 499
+    },
+    {
+      "url": "https://www.tikamoon.de/art-sofa-2-sitzer-woodnest-aus-massi",
+      "domain": "www.tikamoon.de",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [],
+      "clicked": false,
+      "html_size": 395
+    },
+    {
+      "url": "https://www.sklum.com/de/kaufen-3-sitzer-sofa/149837-3-sitze",
+      "domain": "www.sklum.com",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [],
+      "clicked": false,
+      "html_size": 429
+    },
+    {
+      "url": "https://www.sklum.com/de/kaufen-3-sitzer-gartensofas/176185-",
+      "domain": "www.sklum.com",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [],
+      "clicked": false,
+      "html_size": 429
+    },
+    {
+      "url": "https://www.home24.de/produkt/sideboard-dama-iii-beton-dekor",
+      "domain": "www.home24.de",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [],
+      "clicked": false,
+      "html_size": 4
+    },
+    {
+      "url": "https://www.sklum.com/de/kaufen-regale/38509-regal-pex.html",
+      "domain": "www.sklum.com",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [],
+      "clicked": false,
+      "html_size": 429
+    },
+    {
+      "url": "https://www.sklum.com/de/kaufen-regalboden/72262-emine-modul",
+      "domain": "www.sklum.com",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [],
+      "clicked": false,
+      "html_size": 429
+    },
+    {
+      "url": "https://www.tikamoon.de/art-kommode-minimalys-aus-massivem-t",
+      "domain": "www.tikamoon.de",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [],
+      "clicked": false,
+      "html_size": 395
+    },
+    {
+      "url": "https://www.tikamoon.de/art-kommode-aus-massivem-teakholz-ko",
+      "domain": "www.tikamoon.de",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [],
+      "clicked": false,
+      "html_size": 395
+    },
+    {
+      "url": "https://tylko.com/de-de/mobel/regalsystem/4969598%2Cj%2C",
+      "domain": "tylko.com",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [],
+      "clicked": false,
+      "html_size": 31
+    },
+    {
+      "url": "https://tylko.com/de-de/mobel/regalsysteme/3762506%2Cj%2C",
+      "domain": "tylko.com",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [],
+      "clicked": false,
+      "html_size": 31
+    },
+    {
+      "url": "https://www.sofanella.de/stoff-2-sitzer-kinosofa-millesimo/3",
+      "domain": "www.sofanella.de",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [],
+      "clicked": false,
+      "html_size": 330
+    },
+    {
+      "url": "https://www.sofanella.de/stoff-3-sitzer-sofa-millesimo/33-ML",
+      "domain": "www.sofanella.de",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [],
+      "clicked": false,
+      "html_size": 31
+    },
+    {
+      "url": "https://www.futononline.de/futons/futonmatratzen/80/futon-ka",
+      "domain": "www.futononline.de",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [],
+      "clicked": false,
+      "html_size": 444
+    },
+    {
+      "url": "https://www.futononline.de/matratzen/naturmatratzen/77/natur",
+      "domain": "www.futononline.de",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [],
+      "clicked": false,
+      "html_size": 452
+    },
+    {
+      "url": "https://www.woodica.de/mobel/couchtische-aus-eiche/couchtisc",
+      "domain": "www.woodica.de",
+      "has_reviews": false,
+      "review_numbers": [],
+      "systems": [],
+      "clicked": true,
+      "html_size": 422
+    }
+  ],
+  "E-连接失败需重试": []
+}

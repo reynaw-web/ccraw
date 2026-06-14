@@ -1,0 +1,33 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python cache and virtualenv
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+爬虫/.venv/
+
+# Node build output
+爬虫/node_modules/
+爬虫/frontend/.next/
+**/*.tsbuildinfo
+
+# Local environment files
+**/.env
+**/.env.local
+!爬虫/.env.example
+!爬虫/frontend/.env.local.example
+
+# Local runtime state
+爬虫/.dev-runtime/
+爬虫/docs/testsets/runtime-logs/
+爬虫/codex-*.log
+爬虫/phase*-*.log
+完整测试集-真实抓取stdout-*.log
+完整测试集-真实抓取stderr-*.log
+
+# Local databases
+爬虫/data/legacy/*.db
